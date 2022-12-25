@@ -2,7 +2,7 @@
 
 Creative Solutions to Grow Your Business™
 
-[Annette C. Sage](https://annettesage.com/), CEO 
+[**Annette C. Sage**](https://annettesage.com/), CEO 
 
 Email: [info@sagedesigngroup.biz](mailto:info@sagedesigngroup.biz)
 
